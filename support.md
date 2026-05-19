@@ -1,3 +1,7 @@
+---
+permalink: /support/
+---
+
 # Letter Fun Support
 
 Need help with **Letter Fun**? Contact the developer:
@@ -28,4 +32,3 @@ https://qtrcipher.github.io/letter-fun-privacy-policy/
 ## App Information
 
 Letter Fun is a multilingual educational word game for iPhone and iPad.
-
