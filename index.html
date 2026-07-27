@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="سياسة الخصوصية لتطبيق حرف وكلمة، متاحة بالعربية والإنجليزية. Privacy Policy for Family Letters in Arabic and English.">
+  <meta name="theme-color" content="#5138ee">
+  <title>سياسة الخصوصية — حرف وكلمة | Privacy Policy — Family Letters</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #17243b;
+      --muted: #5d6b7f;
+      --surface: #ffffff;
+      --soft: #f2f5ff;
+      --line: #dce3f0;
+      --brand: #5138ee;
+      --brand-dark: #3523ad;
+      --accent: #0a7c6f;
+      --shadow: 0 18px 50px rgba(44, 36, 112, 0.12);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 20% 0%, rgba(81, 56, 238, 0.12), transparent 32rem),
+        linear-gradient(180deg, #f8f9ff 0%, #eef3ff 100%);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Tahoma, Arial, sans-serif;
+      line-height: 1.8;
+    }
+
+    [lang="ar"] {
+      font-family: "SF Arabic", "Noto Sans Arabic", "Segoe UI", Tahoma, Arial, sans-serif;
+      letter-spacing: 0;
+    }
+
+    a {
+      color: var(--brand-dark);
+      text-underline-offset: 0.2em;
+    }
+
+    a:focus-visible {
+      outline: 3px solid #f3b53f;
+      outline-offset: 3px;
+      border-radius: 0.25rem;
+    }
+
+    .skip-link {
+      position: absolute;
+      inset-block-start: 0.75rem;
+      inset-inline-start: 0.75rem;
+      z-index: 10;
+      padding: 0.6rem 0.9rem;
+      color: #fff;
+      background: var(--brand-dark);
+      border-radius: 0.6rem;
+      transform: translateY(-180%);
+    }
+
+    .skip-link:focus {
+      transform: translateY(0);
+    }
+
+    .site-header,
+    main,
+    footer {
+      width: min(100% - 2rem, 72rem);
+      margin-inline: auto;
+    }
+
+    .site-header {
+      padding-block: clamp(3rem, 8vw, 6rem) 2rem;
+      text-align: center;
+    }
+
+    .brand-mark {
+      display: inline-grid;
+      place-items: center;
+      width: 4.5rem;
+      aspect-ratio: 1;
+      margin-block-end: 1rem;
+      color: #fff;
+      background: linear-gradient(145deg, #1688ef, #8a25df);
+      border: 0.25rem solid rgba(255, 255, 255, 0.9);
+      border-radius: 1.35rem;
+      box-shadow: var(--shadow);
+      font-size: 2rem;
+      font-weight: 900;
+    }
+
+    .eyebrow {
+      margin: 0;
+      color: var(--brand-dark);
+      font-size: 0.85rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    [dir="rtl"] .eyebrow {
+      letter-spacing: 0;
+      text-transform: none;
+    }
+
+    h1 {
+      margin-block: 0.4rem 0.5rem;
+      font-size: clamp(2rem, 7vw, 4.2rem);
+      line-height: 1.2;
+      letter-spacing: -0.03em;
+    }
+
+    .subtitle {
+      margin: 0;
+      color: var(--muted);
+      font-size: clamp(1rem, 2.5vw, 1.25rem);
+    }
+
+    .language-nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.75rem;
+      margin-block-start: 1.5rem;
+    }
+
+    .language-nav a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 2.75rem;
+      padding-inline: 1rem;
+      color: var(--brand-dark);
+      background: rgba(255, 255, 255, 0.8);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      font-weight: 750;
+      text-decoration: none;
+    }
+
+    .language-nav a:first-child {
+      color: #fff;
+      background: var(--brand);
+      border-color: var(--brand);
+    }
+
+    .policy {
+      margin-block: 1rem 2.5rem;
+      padding: clamp(1.25rem, 4vw, 3.5rem);
+      text-align: start;
+      background: rgba(255, 255, 255, 0.96);
+      border: 1px solid rgba(220, 227, 240, 0.9);
+      border-radius: 1.5rem;
+      box-shadow: var(--shadow);
+    }
+
+    .policy-header {
+      padding-block-end: 1.5rem;
+      border-block-end: 1px solid var(--line);
+    }
+
+    .policy h2 {
+      margin: 0;
+      font-size: clamp(1.8rem, 4vw, 2.6rem);
+      line-height: 1.3;
+    }
+
+    .updated {
+      margin-block: 0.35rem 0;
+      color: var(--muted);
+    }
+
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.85rem;
+      margin-block: 1.5rem 2rem;
+      padding: 0;
+      list-style: none;
+    }
+
+    .summary-card {
+      padding: 1rem;
+      background: var(--soft);
+      border: 1px solid var(--line);
+      border-radius: 1rem;
+    }
+
+    .summary-card strong {
+      display: block;
+      color: var(--brand-dark);
+      margin-block-end: 0.2rem;
+    }
+
+    section {
+      scroll-margin-block-start: 1rem;
+      margin-block-start: 2rem;
+    }
+
+    section h3 {
+      margin-block: 0 0.45rem;
+      color: var(--brand-dark);
+      font-size: 1.25rem;
+      line-height: 1.45;
+    }
+
+    p,
+    ul {
+      margin-block: 0.55rem;
+    }
+
+    ul {
+      padding-inline-start: 1.35rem;
+    }
+
+    li + li {
+      margin-block-start: 0.4rem;
+    }
+
+    .notice {
+      padding: 1rem 1.1rem;
+      background: #ecfaf6;
+      border-inline-start: 0.3rem solid var(--accent);
+      border-radius: 0.75rem;
+    }
+
+    .contact-card {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.8rem;
+      margin-block-start: 1rem;
+      padding: 1rem 1.15rem;
+      background: var(--soft);
+      border-radius: 0.9rem;
+    }
+
+    .contact-card a {
+      font-weight: 800;
+      direction: ltr;
+      unicode-bidi: isolate;
+    }
+
+    .legal-note {
+      margin-block-start: 2.5rem;
+      padding-block-start: 1rem;
+      color: var(--muted);
+      border-block-start: 1px solid var(--line);
+      font-size: 0.9rem;
+    }
+
+    footer {
+      padding-block: 0 3rem;
+      color: var(--muted);
+      text-align: center;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 42rem) {
+      .summary-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .policy {
+        border-radius: 1rem;
+      }
+    }
+
+    @media print {
+      body {
+        background: #fff;
+      }
+
+      .language-nav,
+      .skip-link {
+        display: none;
+      }
+
+      .policy {
+        box-shadow: none;
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#arabic-policy">انتقل إلى المحتوى</a>
+
+  <header class="site-header">
+    <div class="brand-mark" aria-hidden="true">أ</div>
+    <p class="eyebrow">Family Letters · حرف وكلمة</p>
+    <h1>سياسة الخصوصية</h1>
+    <p class="subtitle">Privacy Policy · العربية أولًا، ثم English</p>
+    <nav class="language-nav" aria-label="اختيار قسم اللغة | Choose language section">
+      <a href="#arabic-policy" lang="ar">العربية</a>
+      <a href="#english-policy" lang="en" dir="ltr">English</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <article id="arabic-policy" lang="ar" dir="rtl" class="policy" aria-labelledby="arabic-title">
+      <header class="policy-header">
+        <h2 id="arabic-title">سياسة الخصوصية لتطبيق حرف وكلمة</h2>
+        <p class="updated">آخر تحديث: ٢٧ يوليو ٢٠٢٦</p>
+      </header>
+
+      <ul class="summary-grid" aria-label="ملخص السياسة">
+        <li class="summary-card"><strong>لا حسابات</strong>لا يطلب التطبيق إنشاء حساب أو تقديم اسم حقيقي أو بريد إلكتروني.</li>
+        <li class="summary-card"><strong>البيانات محلية</strong>يُحفظ التقدم والإعدادات وسجل اللعب على جهازك.</li>
+        <li class="summary-card"><strong>لعب قريب مشفّر</strong>تنتقل بيانات الجولة مباشرة بين الأجهزة القريبة أثناء اللعب الجماعي.</li>
+        <li class="summary-card"><strong>إعلانات مناسبة للأطفال</strong>يطلب التطبيق إعلانات غير مخصصة ومحتوى ذا تصنيف عام.</li>
+      </ul>
+
+      <section id="ar-overview">
+        <h3>١. من نحن ونطاق هذه السياسة</h3>
+        <p>توضح هذه السياسة كيفية تعامل مطوّر تطبيق <strong>حرف وكلمة</strong> (ويُشار إليه بـ«نحن») مع المعلومات عند استخدام التطبيق أو زيارة هذه الصفحة. التطبيق لعبة كلمات تعليمية للعائلات والأطفال، ويعمل أساسًا على الجهاز من دون حساب مستخدم أو خادم خلفي تابع لنا.</p>
+      </section>
+
+      <section id="ar-collection">
+        <h3>٢. المعلومات التي نعالجها ولماذا</h3>
+        <p>لا نطلب اسمك الحقيقي أو عنوانك أو رقم هاتفك أو بريدك الإلكتروني لاستخدام التطبيق. وقد تُعالج الفئات الآتية عند استعمال ميزات محددة:</p>
+        <ul>
+          <li><strong>بيانات اللعب والإعدادات:</strong> اللغة المختارة، التقدم، الإنجازات، سجل الألعاب، الأسماء التي يدخلها اللاعبون، الإجابات والنتائج؛ لتشغيل اللعبة وحفظ التقدم.</li>
+          <li><strong>بيانات الاتصال بالأجهزة القريبة:</strong> اسم اللاعب وبيانات الجولة وحالة الاتصال؛ لتشغيل اللعب الجماعي المحلي.</li>
+          <li><strong>بيانات الإعلانات والموافقة:</strong> قد تعالج Google معلومات تقنية مثل عنوان بروتوكول الإنترنت، ومعلومات الجهاز والتطبيق، والتفاعلات مع الإعلان، وموقعًا تقريبيًا مستنتجًا من الشبكة، وإشارات منع الاحتيال؛ لتقديم الإعلانات وقياسها وحمايتها.</li>
+          <li><strong>بيانات المشتريات:</strong> معرّف المنتج وحالة الشراء والاستحقاق؛ لفتح الميزات المدفوعة واستعادتها. تتولى Apple معالجة معلومات الدفع.</li>
+          <li><strong>مراسلات الدعم:</strong> إذا راسلتنا، نستلم عنوان بريدك ومحتوى الرسالة والبيانات التي تختار إرسالها؛ للرد على طلبك.</li>
+        </ul>
+      </section>
+
+      <section id="ar-local-data">
+        <h3>٣. البيانات المحفوظة على الجهاز</h3>
+        <p>تُحفظ إعدادات التطبيق والتقدم والإنجازات وسجل الألعاب محليًا باستخدام تقنيات تخزين Apple. لا نرفع هذه البيانات إلى خادم تابع لنا. يمكنك حذفها بحذف التطبيق وبياناته من الجهاز.</p>
+      </section>
+
+      <section id="ar-multiplayer">
+        <h3>٤. اللعب الجماعي عبر الأجهزة القريبة</h3>
+        <p>يستخدم التطبيق إطار <span lang="en" dir="ltr">Apple Multipeer Connectivity</span> للعثور على أجهزة قريبة وتبادل أسماء اللاعبين والإجابات والنتائج وإعدادات الجولة مباشرة بينها. تكون جلسة الاتصال مشفّرة، ولا تمر هذه البيانات عبر خادم تابع لنا. تظهر البيانات للمشاركين في الجلسة، وتنتهي معالجة الاتصال عند قطع الجلسة.</p>
+      </section>
+
+      <section id="ar-advertising">
+        <h3>٥. الإعلانات وخيارات الخصوصية</h3>
+        <p>يعرض التطبيق إعلانات لافتة من <span lang="en" dir="ltr">Google AdMob</span> ويستخدم منصة <span lang="en" dir="ltr">Google User Messaging Platform</span> لعرض رسائل الموافقة وخيارات الخصوصية عندما يلزم ذلك.</p>
+        <div class="notice">
+          <strong>حماية الأطفال:</strong> نضبط طلبات الإعلانات على أنها موجهة للأطفال ولمن هم دون سن الموافقة، ونعطّل تخصيص الإعلانات ومعرّف الطرف الأول، ونطلب محتوى ذا تصنيف عام. لا نستخدم معلومات التطبيق لتتبعك عبر تطبيقات أو مواقع شركات أخرى، ولا يطلب التطبيق إذن معرّف الإعلانات من Apple.
+        </div>
+        <p>قد تعالج Google بيانات تقنية لأغراض تقديم الإعلانات السياقية، وقياس الأداء، والأمان، ومنع الاحتيال وفقًا لسياساتها. يمكنك فتح «خيارات الخصوصية» من إعدادات التطبيق عندما تكون متاحة. راجع <a href="https://policies.google.com/privacy" rel="noopener noreferrer">سياسة خصوصية Google</a> و<a href="https://policies.google.com/technologies/ads" rel="noopener noreferrer">كيفية استخدام Google للمعلومات في الإعلانات</a>.</p>
+      </section>
+
+      <section id="ar-purchases">
+        <h3>٦. المشتريات داخل التطبيق</h3>
+        <p>تُنفّذ المشتريات بواسطة <span lang="en" dir="ltr">Apple StoreKit</span>. تستلم Apple تفاصيل الدفع، بينما يستلم التطبيق حالة المعاملة والاستحقاقات اللازمة لفتح الميزات أو استعادتها. تخضع معالجة Apple لبياناتك إلى <a href="https://www.apple.com/legal/privacy/" rel="noopener noreferrer">سياسة خصوصية Apple</a>.</p>
+      </section>
+
+      <section id="ar-legal-basis">
+        <h3>٧. الأساس النظامي للمعالجة</h3>
+        <p>حيثما تتطلب الأنظمة تحديد أساس نظامي، نعتمد على تنفيذ الخدمة التي تطلبها لتشغيل اللعبة والمشتريات، وعلى الموافقة عندما تطلبها قوانين الإعلانات والخصوصية، وعلى المصالح المشروعة في حماية التطبيق ومنع الاحتيال والرد على الدعم، وعلى الالتزام بالمتطلبات النظامية. يمكنك سحب الموافقة من خيارات الخصوصية عندما تنطبق.</p>
+      </section>
+
+      <section id="ar-retention">
+        <h3>٨. مدة الاحتفاظ</h3>
+        <ul>
+          <li>تبقى البيانات المحلية حتى تحذف التطبيق أو بياناته.</li>
+          <li>تُستخدم بيانات جلسة اللعب القريب أثناء الاتصال ولا نخزن نسخة منها على خوادمنا.</li>
+          <li>نحتفظ بمراسلات الدعم بالقدر اللازم للرد وحل الطلب والوفاء بالالتزامات النظامية.</li>
+          <li>تحدد Google وApple مدد الاحتفاظ الخاصة بالبيانات التي تعالجانها وفق سياساتهما.</li>
+        </ul>
+      </section>
+
+      <section id="ar-security">
+        <h3>٩. أمن المعلومات</h3>
+        <p>نستخدم وسائل مناسبة لطبيعة التطبيق، منها عزل بيانات التطبيق في نظام iOS، والاتصال المشفّر بين الأجهزة القريبة، وعدم تشغيل خادم حسابات خاص بنا. ومع ذلك، لا توجد وسيلة تخزين أو نقل مضمونة الأمان بصورة مطلقة.</p>
+      </section>
+
+      <section id="ar-rights">
+        <h3>١٠. حقوقك وخياراتك</h3>
+        <p>بحسب الأنظمة السارية، قد يكون لك حق الوصول إلى بياناتك أو تصحيحها أو حذفها أو الاعتراض على معالجتها أو تقييدها أو سحب الموافقة. يمكنك حذف البيانات المحلية من جهازك، وإدارة المشتريات من حساب Apple، واستخدام خيارات الخصوصية داخل التطبيق، أو مراسلتنا لطلب المساعدة. قد نحتاج إلى معلومات معقولة للتحقق من الطلب، ولا يمكننا حذف بيانات لا نملكها لدى Apple أو Google، لكننا سنوضح لك القنوات المناسبة.</p>
+      </section>
+
+      <section id="ar-children">
+        <h3>١١. خصوصية الأطفال</h3>
+        <p>صُمم التطبيق للأطفال والعائلات. لا يتطلب حسابًا، ولا يطلب من الطفل تقديم معلومات اتصال، ولا يتضمن دردشة عامة أو رفع صور. ينبغي أن يشرف ولي الأمر على استخدام الطفل للتطبيق، وألا يسمح له بإدخال معلومات شخصية في اسم اللاعب أو الإجابات. نستخدم إعدادات الإعلانات الموجهة للأطفال والإعلانات غير المخصصة. إذا اعتقدت أن طفلًا أرسل إلينا معلومات شخصية عبر البريد، فتواصل معنا لحذفها.</p>
+      </section>
+
+      <section id="ar-transfers">
+        <h3>١٢. مقدمو الخدمات والنقل الدولي</h3>
+        <p>تعمل Apple وGoogle عالميًا، وقد تعالجان البيانات التقنية في دول تختلف عن بلد إقامتك مع تطبيق ضماناتهما القانونية والتنظيمية. لا نبيع بياناتك الشخصية. ولا نشاركها إلا مع مقدمي الخدمات المذكورين، أو إذا أوجب النظام ذلك، أو لحماية الحقوق والسلامة.</p>
+      </section>
+
+      <section id="ar-changes">
+        <h3>١٣. التغييرات على هذه السياسة</h3>
+        <p>قد نحدّث هذه السياسة عند تغيير ميزات التطبيق أو المتطلبات النظامية. سننشر النسخة الجديدة في هذه الصفحة ونحدّث تاريخ «آخر تحديث». يُنصح بمراجعة الصفحة دوريًا.</p>
+      </section>
+
+      <section id="ar-contact">
+        <h3>١٤. التواصل معنا</h3>
+        <p>للاستفسارات أو طلبات الخصوصية، تواصل مع مطوّر تطبيق حرف وكلمة:</p>
+        <div class="contact-card">
+          <span>البريد الإلكتروني</span>
+          <a href="mailto:hamam@gccapps.com">hamam@gccapps.com</a>
+        </div>
+      </section>
+
+      <p class="legal-note">تقدم هذه الصفحة معلومات عامة عن ممارسات الخصوصية وليست استشارة قانونية.</p>
+    </article>
+
+    <article id="english-policy" lang="en" dir="ltr" class="policy" aria-labelledby="english-title">
+      <header class="policy-header">
+        <h2 id="english-title">Privacy Policy for Family Letters</h2>
+        <p class="updated">Last updated: July 27, 2026</p>
+      </header>
+
+      <ul class="summary-grid" aria-label="Policy summary">
+        <li class="summary-card"><strong>No accounts</strong>The app does not require an account, real name, or email address.</li>
+        <li class="summary-card"><strong>Local data</strong>Progress, settings, and game history remain on your device.</li>
+        <li class="summary-card"><strong>Encrypted nearby play</strong>Round data travels directly between nearby devices during multiplayer.</li>
+        <li class="summary-card"><strong>Child-directed ads</strong>The app requests non-personalized ads with general-rated content.</li>
+      </ul>
+
+      <section id="en-overview">
+        <h3>1. Who We Are and Scope</h3>
+        <p>This policy explains how the developer of <strong>Family Letters</strong> ("we," "us," or "our") handles information when you use the app or visit this page. Family Letters is an educational word game for families and children. It primarily operates on-device without a user account or a backend server operated by us.</p>
+      </section>
+
+      <section id="en-collection">
+        <h3>2. Information We Process and Why</h3>
+        <p>We do not ask for your real name, postal address, phone number, or email address to use the app. The following categories may be processed when you use specific features:</p>
+        <ul>
+          <li><strong>Game and settings data:</strong> selected language, progress, achievements, game history, player-entered names, answers, and scores—to operate the game and save progress.</li>
+          <li><strong>Nearby connection data:</strong> player name, round data, and connection state—to provide local multiplayer.</li>
+          <li><strong>Advertising and consent data:</strong> Google may process technical information such as IP address, device and app information, ad interactions, network-derived approximate location, and fraud-prevention signals—to deliver, measure, and protect ads.</li>
+          <li><strong>Purchase data:</strong> product identifier, purchase state, and entitlement status—to unlock and restore paid features. Apple processes payment information.</li>
+          <li><strong>Support correspondence:</strong> if you email us, we receive your email address, message, and anything you choose to include—to respond to your request.</li>
+        </ul>
+      </section>
+
+      <section id="en-local-data">
+        <h3>3. Data Stored on Your Device</h3>
+        <p>App settings, progress, achievements, and game history are stored locally using Apple storage technologies. We do not upload this information to a server operated by us. You can remove it by deleting the app and its data from your device.</p>
+      </section>
+
+      <section id="en-multiplayer">
+        <h3>4. Nearby Multiplayer</h3>
+        <p>The app uses Apple Multipeer Connectivity to discover nearby devices and exchange player names, answers, scores, and round settings directly between them. The peer session requires encryption, and this information does not pass through a server operated by us. It is visible to participants in the session, and connection processing ends when the session disconnects.</p>
+      </section>
+
+      <section id="en-advertising">
+        <h3>5. Advertising and Privacy Choices</h3>
+        <p>The app displays banner ads through Google AdMob and uses Google User Messaging Platform to present consent messages and privacy choices where required.</p>
+        <div class="notice">
+          <strong>Children's protections:</strong> We tag ad requests as child-directed and under the age of consent, disable ad personalization and the publisher first-party identifier, and request general-rated content. We do not use app information to track you across other companies' apps or websites, and the app does not request access to Apple's advertising identifier.
+        </div>
+        <p>Google may process technical signals for contextual ad delivery, measurement, security, and fraud prevention under its policies. You can open Privacy Options from the app's settings when available. See the <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google Privacy Policy</a> and <a href="https://policies.google.com/technologies/ads" rel="noopener noreferrer">Google's advertising information</a>.</p>
+      </section>
+
+      <section id="en-purchases">
+        <h3>6. In-App Purchases</h3>
+        <p>Purchases are processed using Apple StoreKit. Apple receives payment details, while the app receives the transaction and entitlement status needed to unlock or restore features. Apple's processing is governed by the <a href="https://www.apple.com/legal/privacy/" rel="noopener noreferrer">Apple Privacy Policy</a>.</p>
+      </section>
+
+      <section id="en-legal-basis">
+        <h3>7. Legal Bases</h3>
+        <p>Where applicable law requires a legal basis, we rely on performance of the service you request for gameplay and purchases; consent where advertising and privacy laws require it; legitimate interests in protecting the app, preventing fraud, and responding to support; and compliance with legal obligations. Where applicable, you may withdraw consent through Privacy Options.</p>
+      </section>
+
+      <section id="en-retention">
+        <h3>8. Data Retention</h3>
+        <ul>
+          <li>Local data remains until you delete the app or its data.</li>
+          <li>Nearby-session data is used during the connection, and we do not retain a server copy.</li>
+          <li>We retain support correspondence only as needed to respond, resolve the request, and meet legal obligations.</li>
+          <li>Google and Apple determine retention for information they process under their respective policies.</li>
+        </ul>
+      </section>
+
+      <section id="en-security">
+        <h3>9. Security</h3>
+        <p>We use safeguards appropriate to the app, including the iOS app sandbox, encrypted nearby peer sessions, and avoiding our own account server. No storage or transmission method can be guaranteed completely secure.</p>
+      </section>
+
+      <section id="en-rights">
+        <h3>10. Your Rights and Choices</h3>
+        <p>Depending on applicable law, you may have rights to access, correct, delete, restrict, or object to processing, and to withdraw consent. You can delete local data from your device, manage purchases through your Apple account, use in-app Privacy Options, or email us for help. We may request reasonable information to verify a request. We cannot directly delete information controlled by Apple or Google, but we can direct you to the appropriate channel.</p>
+      </section>
+
+      <section id="en-children">
+        <h3>11. Children's Privacy</h3>
+        <p>Family Letters is designed for children and families. It does not require an account, ask a child for contact information, provide public chat, or allow photo uploads. A parent or guardian should supervise use and ensure that a child does not enter personal information as a player name or answer. We use child-directed, non-personalized ad settings. If you believe a child emailed personal information to us, contact us so we can delete it.</p>
+      </section>
+
+      <section id="en-transfers">
+        <h3>12. Service Providers and International Transfers</h3>
+        <p>Apple and Google operate globally and may process technical information in countries outside your residence using their legal and organizational safeguards. We do not sell personal information. We disclose it only to the providers described above, when legally required, or when necessary to protect rights and safety.</p>
+      </section>
+
+      <section id="en-changes">
+        <h3>13. Changes to This Policy</h3>
+        <p>We may update this policy when app features or legal requirements change. We will post the new version on this page and revise the "Last updated" date. Please review it periodically.</p>
+      </section>
+
+      <section id="en-contact">
+        <h3>14. Contact Us</h3>
+        <p>For questions or privacy requests, contact the developer of Family Letters:</p>
+        <div class="contact-card">
+          <span>Email</span>
+          <a href="mailto:hamam@gccapps.com">hamam@gccapps.com</a>
+        </div>
+      </section>
+
+      <p class="legal-note">This page provides general information about our privacy practices and is not legal advice.</p>
+    </article>
+  </main>
+
+  <footer>
+    <p>© 2026 Family Letters · حرف وكلمة</p>
+    <p>هذه الصفحة لا تستخدم ملفات تعريف الارتباط أو أدوات التحليل. This page uses no cookies or analytics.</p>
+  </footer>
+</body>
+</html>

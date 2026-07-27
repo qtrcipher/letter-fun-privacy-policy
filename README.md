@@ -1,7 +1,6 @@
-# Letter Fun Privacy Policy and Support
+# Family Letters Privacy Policy
 
-This repository hosts public legal and support pages for **Letter Fun**, an iOS educational word game.
+This public repository hosts the single-page Arabic-first bilingual privacy policy for **Family Letters / حرف وكلمة**.
 
-- Privacy Policy: [index.md](index.md)
-- Support: [support.md](support.md)
-- Public site URL, after GitHub Pages is enabled: `https://qtrcipher.github.io/letter-fun-privacy-policy/`
+- Public policy: `https://qtrcipher.github.io/family-letters-privacy-policy/`
+- Contact: `hamam@gccapps.com`
